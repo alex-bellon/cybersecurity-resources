@@ -26,6 +26,7 @@
 - [WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Web scanner
 - [xray](https://github.com/evilsocket/xray) - A tool for recon, mapping and OSINT gathering from public networks
 - [zmap](https://github.com/zmap/zmap) - Fast single packet network scanner
+- [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 ## Keyloggers
 - [BeeLogger](https://github.com/4w4k3/BeeLogger) - Generate Gmail Emailing Keyloggers to Windows
@@ -63,7 +64,7 @@
 ## Vulnerability Analysis
 - [Am-I-affected-by-Meltdown](https://github.com/raphaelsc/Am-I-affected-by-Meltdown) - Meltdown Exploit - Proof-of-concept
 - [InSpectre](https://www.grc.com/inspectre.htm) - Examine Windows for Meltdown and Spectre attack
-- [linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester) - Linux privilege escalation auditing tool
+- [linux-exploit-suggester](https://github.com/The-Z-Labs/linux-exploit-suggester) - Linux privilege escalation auditing tool
 - [Lynis](https://cisofy.com/lynis/) - Auditing tool for Unix-based system
 - [Nmap](https://nmap.org) - The Network Mapper
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection and database takeover tool
